@@ -1,0 +1,20 @@
+body {
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ปรับแต่ง scrollbar ให้ดูละมุนเข้ากับโทนชมพู */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #fff5f7;
+}
+::-webkit-scrollbar-thumb {
+    background: #fbcfe8;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #f9a8d4;
+}
